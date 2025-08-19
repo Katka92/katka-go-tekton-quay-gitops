@@ -1,0 +1,6 @@
+apiVersion: "pipelinesascode.tekton.dev/v1alpha1"
+kind: Repository
+metadata:
+  name: katka-go-tekton-quay-repository
+spec:
+  url: https://github.com/rhtap-qe-acc/katka-go-tekton-quay
